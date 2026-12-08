@@ -9,14 +9,14 @@ importers:
   .:
     dependencies:
       '@clawnify/app':
-        specifier: ^0.4.11
-        version: 0.4.11(@cloudflare/workers-types@4.20260702.1)(@hono/zod-openapi@0.18.4(hono@4.12.2)(zod@3.25.76))(@phosphor-icons/react@2.1.10(react-dom@19.2.7(react@19.2.7))(react@19.2.7))(hono@4.12.2)(react@19.2.7)
+        specifier: ^0.4.17
+        version: 0.4.17(@cloudflare/workers-types@4.20260702.1)(@hono/zod-openapi@0.18.4(hono@4.12.2)(zod@3.25.76))(@phosphor-icons/react@2.1.10(react-dom@19.2.7(react@19.2.7))(react@19.2.7))(hono@4.12.2)(react@19.2.7)
       '@clawnify/connections':
         specifier: ^0.5.1
         version: 0.5.1
       '@clawnify/db':
-        specifier: ^0.4.3
-        version: 0.4.3(@cloudflare/workers-types@4.20260702.1)
+        specifier: ^0.4.4
+        version: 0.4.4(@cloudflare/workers-types@4.20260702.1)
       '@clawnify/queue':
         specifier: ^0.1.1
         version: 0.1.1
@@ -226,8 +226,8 @@ packages:
     resolution: {integrity: sha512-LwdZHpScM4Qz8Xw2iKSzS+cfglZzJGvofQICy7W7v4caru4EaAmyUuO6BGrbyQ2mYV11W0U8j5mBhd14dd3B0A==}
     engines: {node: '>=6.9.0'}
 
-  '@clawnify/app@0.4.11':
-    resolution: {integrity: sha512-ZEG+3C0MZQMd3Bd0JAkQIkkP1kO0zYl/tyh0Ru5CGVZfxyl0Rkqa6nPjvsr3a51UFynfmpPMHhaUI1XFL+CFeg==}
+  '@clawnify/app@0.4.17':
+    resolution: {integrity: sha512-ognxA74nnbcK1HZYsvSgW/0YSxjEF9rZ0sbYhqIOdF4eY+h9xIK18YL/FDhzEGOkPQ7P1Ic+BpiOuBgSA/kOHg==}
     peerDependencies:
       '@hono/zod-openapi': '>=0.18 <1'
       '@phosphor-icons/react': '>=2'
@@ -242,8 +242,8 @@ packages:
   '@clawnify/connections@0.5.1':
     resolution: {integrity: sha512-qQwZIjpkMUmhzNpqMhQyHI8ttcpEHIYLoI4h66fNrxoyDIgINz8v9Cau53EHcBOuCr/huWp8XXBuuhnJsVXvRQ==}
 
-  '@clawnify/db@0.4.3':
-    resolution: {integrity: sha512-7CqhOilLT3xjyKwO1+B4hfo/Cy2jpkLfpmgXaiQUpKLmvyPYtqOf+3w+QQyGo0QWy5QzjN60HCX0COjk055ldg==}
+  '@clawnify/db@0.4.4':
+    resolution: {integrity: sha512-pzR468adI8bBpIBKAiv7gpTXLaVVpKCkh7HZZdtr4yNnpBvpB1VWGJIydNKGL9kjyW8l/CkvaTnCafsM6/T2Sw==}
 
   '@clawnify/integrations@0.4.0':
     resolution: {integrity: sha512-epX7r9VHczmjHJuegsn1ogRM9SG8CsYLsyF6hfxN3uV4nDYjdWazNingZnAgOI+ynVj0ZLV8x2rUnNoUUnSuQw==}
@@ -251,8 +251,8 @@ packages:
   '@clawnify/queue@0.1.1':
     resolution: {integrity: sha512-6gfaz4B3rVVFWMB0IjJ0mt3ausETXpiWodRqShMBTRwVtNyCXJ4FO4/f3qc/TYtnA9ZZBPVeBLjbzg5nTqvULw==}
 
-  '@clawnify/routes@0.3.0':
-    resolution: {integrity: sha512-ALKVoN1ui9KXSSoybSKumEiJ7fTAe793y2HwCPGEkvXlgV29yAGXad8qVOeGYzrKe6KACJ8twFA4uheQrJSmqA==}
+  '@clawnify/routes@0.3.1':
+    resolution: {integrity: sha512-Q4hhC7UY+nE1x7z9WIniT9s0bdCfeHddnhKN4J83J62RSnDZA8cS9fRI7v4RNTm+glJsTAiBTmPcb4+O8z4Baw==}
     peerDependencies:
       '@hono/zod-openapi': '>=0.18 <1'
       hono: '*'
@@ -2438,7 +2438,7 @@ snapshots:
       '@babel/code-frame': 7.29.0
       '@babel/generator': 7.29.1
       '@babel/helper-compilation-targets': 7.28.6
-      '@babel/helper-module-transforms': 7.28.6(@babel/core@7.29.0(supports-color@10.2.2))
+      '@babel/helper-module-transforms': 7.28.6(@babel/core@7.29.0(supports-color@10.2.2))(supports-color@10.2.2)
       '@babel/helpers': 7.28.6
       '@babel/parser': 7.29.0
       '@babel/template': 7.28.6
@@ -2471,17 +2471,17 @@ snapshots:
 
   '@babel/helper-globals@7.28.0': {}
 
-  '@babel/helper-module-imports@7.28.6':
+  '@babel/helper-module-imports@7.28.6(supports-color@10.2.2)':
     dependencies:
       '@babel/traverse': 7.29.0(supports-color@10.2.2)
       '@babel/types': 7.29.0
     transitivePeerDependencies:
       - supports-color
 
-  '@babel/helper-module-transforms@7.28.6(@babel/core@7.29.0(supports-color@10.2.2))':
+  '@babel/helper-module-transforms@7.28.6(@babel/core@7.29.0(supports-color@10.2.2))(supports-color@10.2.2)':
     dependencies:
       '@babel/core': 7.29.0(supports-color@10.2.2)
-      '@babel/helper-module-imports': 7.28.6
+      '@babel/helper-module-imports': 7.28.6(supports-color@10.2.2)
       '@babel/helper-validator-identifier': 7.28.5
       '@babel/traverse': 7.29.0(supports-color@10.2.2)
     transitivePeerDependencies:
@@ -2537,10 +2537,10 @@ snapshots:
       '@babel/helper-string-parser': 7.27.1
       '@babel/helper-validator-identifier': 7.28.5
 
-  '@clawnify/app@0.4.11(@cloudflare/workers-types@4.20260702.1)(@hono/zod-openapi@0.18.4(hono@4.12.2)(zod@3.25.76))(@phosphor-icons/react@2.1.10(react-dom@19.2.7(react@19.2.7))(react@19.2.7))(hono@4.12.2)(react@19.2.7)':
+  '@clawnify/app@0.4.17(@cloudflare/workers-types@4.20260702.1)(@hono/zod-openapi@0.18.4(hono@4.12.2)(zod@3.25.76))(@phosphor-icons/react@2.1.10(react-dom@19.2.7(react@19.2.7))(react@19.2.7))(hono@4.12.2)(react@19.2.7)':
     dependencies:
-      '@clawnify/db': 0.4.3(@cloudflare/workers-types@4.20260702.1)
-      '@clawnify/routes': 0.3.0(@hono/zod-openapi@0.18.4(hono@4.12.2)(zod@3.25.76))(hono@4.12.2)
+      '@clawnify/db': 0.4.4(@cloudflare/workers-types@4.20260702.1)
+      '@clawnify/routes': 0.3.1(@hono/zod-openapi@0.18.4(hono@4.12.2)(zod@3.25.76))(hono@4.12.2)
       '@hono/zod-openapi': 0.18.4(hono@4.12.2)(zod@3.25.76)
       hono: 4.12.2
     optionalDependencies:
@@ -2581,7 +2581,7 @@ snapshots:
     dependencies:
       '@clawnify/integrations': 0.4.0
 
-  '@clawnify/db@0.4.3(@cloudflare/workers-types@4.20260702.1)':
+  '@clawnify/db@0.4.4(@cloudflare/workers-types@4.20260702.1)':
     dependencies:
       drizzle-orm: 0.45.2(@cloudflare/workers-types@4.20260702.1)
     transitivePeerDependencies:
@@ -2619,7 +2619,7 @@ snapshots:
 
   '@clawnify/queue@0.1.1': {}
 
-  '@clawnify/routes@0.3.0(@hono/zod-openapi@0.18.4(hono@4.12.2)(zod@3.25.76))(hono@4.12.2)':
+  '@clawnify/routes@0.3.1(@hono/zod-openapi@0.18.4(hono@4.12.2)(zod@3.25.76))(hono@4.12.2)':
     dependencies:
       '@hono/zod-openapi': 0.18.4(hono@4.12.2)(zod@3.25.76)
       hono: 4.12.2
