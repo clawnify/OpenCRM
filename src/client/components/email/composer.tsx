@@ -184,10 +184,10 @@ function ComposerWindow({ draft, onChange, size, onSize, right, next, onNext, on
   };
 
   const header = (
-    <div className="flex h-11 shrink-0 items-center gap-2 border-b border-border pl-4 pr-2">
+    <div className="flex h-10 shrink-0 items-center gap-2 border-b border-border pl-4 pr-2">
       <button type="button" className="flex min-w-0 flex-1 items-center gap-2 text-left" onClick={() => onSize(size === "minimized" ? "docked" : "minimized")}>
         <MailPlus className="size-4 shrink-0 text-muted-foreground" aria-hidden />
-        <span className="truncate text-sm font-medium">{size === "minimized" && draft.subject ? draft.subject : title}</span>
+        <span className="truncate text-sm font-semibold">{size === "minimized" && draft.subject ? draft.subject : title}</span>
       </button>
       <Button type="button" variant="ghost" size="icon" aria-label={size === "minimized" ? "Restore" : "Minimize"} title={size === "minimized" ? "Restore" : "Minimize"}
         onClick={() => onSize(size === "minimized" ? "docked" : "minimized")}>

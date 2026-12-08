@@ -72,9 +72,9 @@ export function EmailView({ email, onClose }: { email: ContactEmail | null; onCl
 
   return (
     <Dialog open={!!email} onOpenChange={(o) => !o && onClose()}>
-      <DialogContent className="flex max-h-[min(44rem,calc(100vh-4rem))] flex-col gap-0 overflow-hidden p-0 sm:max-w-2xl">
-        <div className="flex h-11 shrink-0 items-center gap-2 border-b border-border px-4 text-sm text-muted-foreground">
-          <Mail className="size-4" aria-hidden /> View email
+      <DialogContent className="flex max-h-[min(44rem,calc(100vh-4rem))] flex-col gap-0 overflow-hidden p-0 sm:max-w-2xl [&>button:last-child]:top-3">
+        <div className="flex h-10 shrink-0 items-center gap-2 border-b border-border px-4 text-sm font-semibold">
+          <Mail className="size-4 text-muted-foreground" aria-hidden /> View email
         </div>
         <div className="flex shrink-0 items-start gap-3 px-5 pt-4">
           <DialogTitle className="min-w-0 flex-1 text-base leading-6">{subject || "(no subject)"}</DialogTitle>

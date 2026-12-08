@@ -48,17 +48,17 @@ export function CategoryBadge({ value, className }: { value?: string | null; cla
   );
 }
 
-/** Sticky page toolbar: heading-1 left (with live count), actions right. */
+/** Sticky page toolbar: 40px, the title in body type (with live count) left, actions right. */
 export function PageHeader({ title, count, children }: { title: string; count?: number; children?: ReactNode }) {
   return (
-    <header className="flex h-14 shrink-0 items-center justify-between gap-3 border-b border-border px-6">
-      <div className="flex items-baseline gap-2.5">
-        <h1 className="text-[1.375rem] font-semibold tracking-[-0.01em]">{title}</h1>
+    <header className="flex h-10 shrink-0 items-center justify-between gap-3 border-b border-border px-4">
+      <div className="flex min-w-0 items-baseline gap-2">
+        <h1 className="truncate text-sm font-semibold">{title}</h1>
         {count !== undefined && (
           <span className="tabular text-[0.8125rem] text-muted-foreground">{count} {count === 1 ? "record" : "records"}</span>
         )}
       </div>
-      <div className="flex items-center gap-2">{children}</div>
+      <div className="flex items-center gap-1.5">{children}</div>
     </header>
   );
 }
