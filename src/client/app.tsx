@@ -89,7 +89,7 @@ export function App() {
             onClick={() => setNavCollapsed((v) => !v)}
             aria-label={navCollapsed ? "Expand sidebar" : "Collapse sidebar"}
             title={navCollapsed ? "Expand sidebar" : "Collapse sidebar"}
-            className="absolute right-2 top-3.5 z-10 hidden size-7 items-center justify-center rounded-[0.5rem] text-muted-foreground hover:bg-border/60 hover:text-foreground md:inline-flex"
+            className="absolute right-2 top-1.5 z-10 hidden size-7 items-center justify-center rounded-[0.5rem] text-muted-foreground hover:bg-border/60 hover:text-foreground md:inline-flex"
           >
             <PanelLeft className="size-4" />
           </button>

@@ -287,7 +287,7 @@ aside.cn-nav {
   color: var(--foreground);
 }
 aside.cn-nav .cn-nav-brand {
-  height: 3.5rem;                       /* = the page toolbar, so the rule runs across */
+  height: 2.5rem;                       /* = the page toolbar, so the rule runs across */
   padding: 0 1rem;
   border-bottom: 1px solid var(--sidebar-border);
   font-size: 0.9375rem;

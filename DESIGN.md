@@ -385,7 +385,7 @@ A 1200px max-width container for table/list apps; a full-bleed flex layout with 
 
 Standard chrome:
 
-- **Toolbar** — sticky top bar, page title (`heading-1`) left, actions right, `border` underneath.
+- **Toolbar** — sticky 40px top bar (the sidebar's brand row is the same height, so the rule runs across), page title in 14px / 600 left, actions right, `border` underneath. Chrome-sized, so inside the Clawnify dashboard it does not stack a second, taller bar under the dashboard's own.
 - **Sidebar** — `surface`, `border` on the right edge, nav groups separated by hairline dividers with a muted Title-case group label per section. Rows (`sidebar-item`) are **foreground** text with foreground icons — they read as primary, not muted. The **active row is a soft brand-coral (`primary`) tint pill** with primary-coral text and icon (`sidebar-item-active`) — the active nav state is the one place the brand color marks *location* rather than the single CTA action. Locked/disabled rows go `faint`.
 - **Cards** use `zone-padding` (20px) per zone so grouped content breathes; **table rows** stay tight (8–10px vertical). Cards relax; tables compress.
 
@@ -502,7 +502,7 @@ The signature is **not reserved for big apps**. The simplest possible request �
 
 Concretely, the non-negotiables for a minimal app:
 
-1. **A toolbar** with the app name in `heading-1` and the single primary action as a coral `button-primary`. Never a floating centered `<h1>`.
+1. **A toolbar** with the page title in 14px / 600 and the single primary action as a coral `button-primary`. Never a floating centered `<h1>`.
 2. **Content in a `card` with eyebrow-labeled zones** — even one list gets its eyebrow (`TASKS · 4 OPEN`). The count in the eyebrow is the cheapest way to make a list feel instrumented.
 3. **A real empty state** — "No tasks yet. Add your first above." — not a blank card.
 4. **Metadata as chips**, dates/counts in `data` type, completed items in `muted` with strikethrough.

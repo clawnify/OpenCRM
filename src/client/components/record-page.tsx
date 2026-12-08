@@ -33,10 +33,10 @@ export function AskAi({ about }: { about: string }) {
   );
 }
 
-/** Top bar: h-14 + rule, continuous with the sidebar. */
+/** Top bar: h-10 + rule, the page header's height. */
 export function RecordTopBar({ onClose, crumb }: { onClose: () => void; crumb: string }) {
   return (
-    <header className="flex h-14 shrink-0 items-center gap-1 border-b border-border px-3">
+    <header className="flex h-10 shrink-0 items-center gap-1 border-b border-border px-2">
       <Button variant="ghost" size="icon" onClick={onClose} aria-label={`Back to ${crumb.toLowerCase()}`}>
         <svg viewBox="0 0 24 24" className="size-4" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><path d="M18 6 6 18M6 6l12 12" /></svg>
       </Button>
@@ -59,10 +59,10 @@ export function RecordPanel({ label, children }: { label: string; children: Reac
   );
 }
 
-/** Panel top bar: the record type, then open-as-full-page and close. Same h-14 rule as the page header. */
+/** Panel top bar: the record type, then open-as-full-page and close. Same h-10 rule as the page header. */
 export function RecordPanelHeader({ icon: Icon, label, onExpand, onClose }: { icon: Icon; label: string; onExpand: () => void; onClose: () => void }) {
   return (
-    <header className="flex h-14 shrink-0 items-center gap-1 border-b border-border pl-4 pr-3">
+    <header className="flex h-10 shrink-0 items-center gap-1 border-b border-border pl-4 pr-2">
       <span className="inline-flex flex-1 items-center gap-2 text-[0.8125rem] text-muted-foreground">
         <Icon className="size-4" /> {label}
       </span>
