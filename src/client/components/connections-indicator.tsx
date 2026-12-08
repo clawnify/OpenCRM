@@ -11,8 +11,8 @@ const ITEMS = [
 ] as const;
 
 // Integration health as one pill: an icon per connection, lit when wired in
-// Clawnify and dimmed when not, then a dot that is green when all are
-// connected. Read-only: connecting happens in the Clawnify dashboard. Inside
+// Clawnify and dimmed when not, then a green dot once all are connected (no
+// warning colour when one is missing: its dimmed icon says so). Read-only: connecting happens in the Clawnify dashboard. Inside
 // the dashboard it draws nothing, because the dashboard's own top bar shows
 // the app's integrations in the same kind of pill.
 export function ConnectionsIndicator() {
@@ -34,7 +34,7 @@ export function ConnectionsIndicator() {
           {ITEMS.map(({ key, icon: Icon }) => (
             <Icon key={key} className={cn("size-3.5", connections[key] ? "text-foreground" : "text-muted-foreground opacity-50")} />
           ))}
-          <span aria-hidden className={cn("size-1.5 rounded-full", missing.length === 0 ? "bg-success-solid" : "bg-warning-solid")} />
+          {missing.length === 0 && <span aria-hidden className="size-1.5 rounded-full bg-success-solid" />}
         </span>
       </TooltipTrigger>
       <TooltipContent>{summary}</TooltipContent>
