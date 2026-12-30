@@ -7,6 +7,7 @@
     "db:migrate": "wrangler d1 execute open-crm-db --local --file=src/server/schema.sql",
     "dev": "pnpm db:migrate && concurrently -n ui,api -c cyan,green \"vite\" \"wrangler dev --port 8787\"",
     "build": "vite build",
+    "start": "pnpm build && wrangler d1 execute open-crm-db --local --persist-to data --file=src/server/schema.sql && X_LOCAL_EXPLORER=false wrangler dev --config wrangler.selfhost.toml --persist-to data",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
