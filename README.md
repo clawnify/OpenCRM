@@ -48,14 +48,14 @@ pnpm install
 pnpm run dev
 ```
 
-Open `http://localhost:5175` in your browser. Data persists in `data.db`.
+Open `http://localhost:5173` in your browser. Data persists in `.wrangler/state/`.
 
 ### Agent Mode (for browser automation)
 
 Append `?agent=true` to the URL:
 
 ```
-http://localhost:5175/?agent=true
+http://localhost:5173/?agent=true
 ```
 
 This activates an agent-friendly UI with:
@@ -65,6 +65,25 @@ This activates an agent-friendly UI with:
 - Semantic labels on all interactive elements
 
 The human UI stays unchanged — hover-to-reveal actions, compact spacing, and a clean interface.
+
+## Run it on your own server
+
+```bash
+pnpm install
+pnpm start
+```
+
+This builds the app and serves it at `http://127.0.0.1:8080`. Your data stays on that machine, in the `data/` folder. Use another port with `pnpm start --port 9000`.
+
+Before anyone else uses it:
+
+- **Put a sign-in in front of it.** The app has none, so whoever can reach it can read and change everything. It only answers on the machine itself: open it to your team through a reverse proxy that asks people to log in.
+- **Have the proxy remove incoming `X-Clawnify-*` headers.** On Clawnify they say who is making a request, and the app trusts them.
+- **Back up `data/`.** Stop the app, copy the folder, then update. `pnpm start` creates new tables, but it does not add new columns to the tables you already have.
+
+It runs as one process on one machine, on a runtime made for development. That suits one team, not a public website.
+
+Companies, contacts and deals work in your own copy. Tasks, email and meeting sync, AI columns and the Slack connection need Clawnify, so they stay off.
 
 ## Tech Stack
 
